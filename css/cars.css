@@ -1,0 +1,578 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&display=swap');
+
+@font-face {
+    font-family: 'Wadik';
+    src: url('../Wadik.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    margin: 0 auto;
+}
+
+header {
+    border: none;
+    padding-top: 30px;
+}
+
+header .content_right {
+    font-family: "Onest", serif;
+    font-weight: 300;
+    font-size: 15px;
+    color: #716763;
+    margin: 0;
+}
+
+header .content_left img {
+    margin-right: 40px;
+}
+
+
+.block {
+    margin-top: 100px;
+}
+
+.block_text {
+    margin: 0;
+}
+
+footer {
+    background: #716763;
+    padding: 50px 0;
+    background-image: url("../assets/logo.png");
+    background-size: 30vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin-top: 100px;
+}
+
+.container {
+    width: 1160px;
+    margin: 0 auto;
+}
+
+.content {
+    display: inline-block;
+    width: 49%;
+    margin: 0;
+}
+
+.content_left {
+    text-align: left;
+}
+
+.content_right {
+    text-align: right;
+    font-family: "Onest", serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 210%;
+    color: #fff;
+}
+
+footer a {
+    text-decoration: none;
+    font-family: "Onest", serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 210%;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+}
+
+
+.heading-center {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 110%;
+    color: #716763;
+    text-align: center;
+}
+
+button:hover {
+    transform: scale(1.05);
+    transition: 1.3s;
+}
+
+button {
+    transform: scale(1);
+    transition: 1.3s;
+}
+
+.block_form {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.block_form_heading {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 110%;
+    color: #716763;
+}
+
+.block_form_text {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #716763;
+    margin-top: 12px;
+}
+
+
+form button:hover {
+    background: linear-gradient(90deg, #ca4744 0%, #fd6266 50%, #ca4744 100%);
+}
+
+form button:active {
+    background: linear-gradient(90deg, #b61c19 0%, #b61c19 50%, #b61c19 100%);
+}
+
+.content_block_left {
+    display: flex;
+    align-items: center;
+}
+
+.list-nav {
+    list-style: none;
+}
+
+.list-nav_item a {
+    text-decoration: none;
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #837a77;
+}
+
+.list-nav_item {
+    margin: 20px;
+}
+
+.navigation_header {
+    box-shadow: 0 0 54px 0 rgba(113, 103, 99, 0.2);
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px 20px 20px 20px;
+    position: absolute;
+    z-index: 1;
+    width: 57vw;
+}
+
+#menu:hover {
+    transform: scale(1.1);
+    transition: 1.3s;
+}
+
+#menu {
+    transition: 1.3s;
+}
+
+.invisible {
+    opacity: 0;
+    transition: 1s;
+}
+
+.visible {
+    opacity: 100%;
+    transition: 1s;
+}
+
+.card-box {
+    margin-top: 30px;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border-radius: 24px;
+    width: 560px;
+    height: 608px;
+    box-shadow: 0 0 66px 0 rgba(113, 103, 99, 0.2);
+    background: #fff;
+    transition: 1.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: 1.3s;
+}
+
+.card-img {
+    border-radius: 12px;
+    width: 535px;
+    height: 304px;
+    margin: 13px 13px 0 13px;
+}
+
+.card-name {
+    font-family: "Wadik", serif;
+    font-weight: 700;
+    font-size: 52px;
+    text-align: center;
+    color: #716763;
+    margin: 24px 0;
+}
+
+.card-avto-info {
+    width: 535px;
+    margin: 0 13px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-num-imfo {
+    font-family: "Wadik", serif;
+    font-weight: 700;
+    font-size: 36px;
+    text-align: center;
+    color: #716763;
+    margin: 0;
+}
+
+.card-num-imfo span {
+    font-size: 13px;
+}
+
+.card-text-info {
+    font-family: "Onest", serif;
+    font-weight: 500;
+    font-size: 6px;
+    letter-spacing: 0.7em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #716763;
+    margin: 0;
+}
+
+.card-btn-box {
+    margin-top: 25px;
+}
+
+.card-btn {
+    border-radius: 18px;
+    border: none;
+    width: 282px;
+    height: 84px;
+    background: linear-gradient(90deg, #b61c19 0%, #fd6266 50%, #b61c19 100%);
+}
+
+.btn-text {
+    font-family: "Montserrat", serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.a-text {
+    display: flex;
+    align-items: center;
+}
+
+.card-a {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: rgba(113, 103, 99, 0.7);
+    text-decoration: none;
+    border-bottom: 1.22px solid rgba(156, 149, 146, 0.4);
+}
+
+.form-rent-box {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    background: rgba(91, 91, 91, 0.8);
+    z-index: 1;
+    top: 0;
+    left: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-rent {
+    border-radius: 20px;
+    width: 760px;
+    height: 637px;
+    box-shadow: 0 0 54px 0 rgba(113, 103, 99, 0.2);
+    background: #fff;
+}
+
+#close-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin: 20px 20px 0 0;
+}
+
+.close-box {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+}
+
+.rent-form-heading {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 110%;
+    text-align: center;
+    color: #c02624;
+    margin: 0;
+}
+
+.rent-form-description {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    text-align: center;
+    color: #837a77;
+    margin: 0;
+    margin-top: 5px;
+}
+
+.form-rent-input-box {
+    margin: 10px 60px 0 60px;
+    width: 640px;
+
+}
+
+input::placeholder {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(131, 122, 119, 0.3);
+    padding-left: 60px;
+
+}
+
+.form-rent-input-box input {
+    border: 1px solid rgba(166, 160, 157, 0.3);
+    border-radius: 10px;
+    width: 640px;
+    height: 86px;
+    background: #fff;
+    margin-bottom: 20px;
+}
+
+#name {
+    background-image: url("../assets/name.png");
+    background-repeat: no-repeat;
+    background-position: 25px 35px;
+}
+
+#phone {
+    background-image: url("../assets/phonenumber.png");
+    background-repeat: no-repeat;
+    background-position: 25px 35px;
+}
+
+/*
+#date {
+    background-image: url("../assets/calendar_month.png");
+    background-repeat: no-repeat;
+    background-position: 25px 35px;
+}
+
+
+input[type="date"]::before {
+    content: attr(placeholder);
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(131, 122, 119, 0.3);
+    padding-left: 60px;
+    margin-top: 33px;
+
+}
+*/
+
+
+
+input[type=date]::-webkit-datetime-edit-text {
+    color: #837a77;
+}
+
+
+input[type=date]::-webkit-datetime-edit-month-field {
+    /*
+    -webkit-appearance: none;
+    display: none;*/
+    color: #837a77;
+}
+
+
+input[type=date]::-webkit-datetime-edit-day-field {
+    padding-left: 60px;
+    color: #837a77;
+}
+
+input[type=date]::-webkit-datetime-edit-year-field {
+    color: #837a77;
+}
+
+#check {
+    border: 1px solid rgba(166, 160, 157, 0.3);
+    border-radius: 10px;
+    width: 30px;
+    height: 30px;
+    box-shadow: 0 0 54px 0 rgba(113, 103, 99, 0.2);
+    background: #fff;
+    margin: 0;
+    opacity: 30%;
+    cursor: pointer;
+}
+
+.form-rent-input-box label {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    color: #837a77;
+    margin: 5px 0 3px 30px;
+    cursor: pointer;
+}
+
+.check-container {
+    display: flex;
+    align-items: center;
+}
+
+#btn-rent {
+    margin: 20px 60px 60px 60px;
+    border-radius: 10px;
+    border: none;
+    width: 640px;
+    height: 78px;
+    box-shadow: 0 22px 44px 0 #fb6063;
+    background: linear-gradient(90deg, #b61c19 0%, #fd6266 50%, #b61c19 100%);
+}
+
+#btn-rent p {
+    font-family: "Montserrat", serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+}
+
+#btn-rent:hover {
+    box-shadow: 0 22px 44px 0 #fb6063;
+    background: linear-gradient(90deg, #f95a57 0%, #fd6266 50%, #f95a57 100%);
+}
+
+#btn-rent:active {
+    box-shadow: 0 22px 44px 0 #fb6063;
+    background: linear-gradient(90deg, #700907 0%, #b61c19 50%, #700907 100%);
+}
+
+#logo,
+#menu {
+    height: 30px;
+}
+
+@media (max-width: 1200px) {
+    header {
+        padding-top: 20px;
+    }
+
+    header .content_right {
+        font-size: 12px;
+    }
+
+    #logo,
+    #menu {
+        height: 23px;
+    }
+
+    .container {
+        width: 940px;
+        margin: 0 auto;
+    }
+
+    header .content_left img {
+        margin-right: 20px;
+    }
+
+    .heading-center {
+        font-size: 56px;
+    }
+
+    .card-box {
+        margin-top: 20px;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+
+    .card {
+        width: 460px;
+        height: 493px;
+    }
+
+    .card-img {
+        border-radius: 10px;
+        width: 440px;
+        height: 246px;
+        margin: 10px 10px 0 10px;
+    }
+
+    .card-name {
+        font-size: 42px;
+        margin: 20px 0;
+    }
+
+    .card-avto-info {
+        width: 440px;
+        margin: 0 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .card-num-imfo {
+        font-size: 29px;
+    }
+
+    .card-btn {
+        border-radius: 15px;
+        width: 232px;
+        height: 68px;
+    }
+
+    .btn-text {
+        font-size: 11px;
+    }
+
+    .card-a {
+        font-size: 19px;
+        border-bottom: 1.22px solid rgba(156, 149, 146, 0.4);
+    }
+
+    .card-btn-box {
+        margin-top: 25px;
+    }
+
+}

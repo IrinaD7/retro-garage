@@ -1,0 +1,486 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&display=swap');
+
+@font-face {
+    font-family: 'Wadik';
+    src: url('../Wadik.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    margin: 0 auto;
+}
+
+header {
+    border: none;
+    padding-top: 30px;
+}
+
+header .content_right {
+    font-family: "Onest", serif;
+    font-weight: 300;
+    font-size: 15px;
+    color: #716763;
+    margin: 0;
+}
+
+header .content_left img {
+    margin-right: 40px;
+}
+
+
+.block {
+    margin-top: 100px;
+}
+
+.block_text {
+    margin: 0;
+}
+
+
+.text-description {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #716763;
+    margin-top: 25px;
+}
+
+.list-service-item {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #716763;
+}
+
+.services_info img {
+    width: 100%;
+}
+
+#logo, #menu{
+    height: 30px;
+}
+
+.btn-info {
+    margin-top: 20px;
+}
+
+.btn, .btn-descr {
+    display: inline-block;
+}
+
+.btn-descr {
+    margin-left: 40px;
+}
+
+
+.text-descr {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #716763;
+}
+
+footer {
+    background: #716763;
+    padding: 50px 0;
+    background-image: url("../assets/logo.png");
+    background-size: 30vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin-top: 100px;
+}
+
+.container {
+    width: 1160px;
+    margin: 0 auto;
+}
+
+.content {
+    display: inline-block;
+    width: 49%;
+    margin: 0;
+}
+
+.content_left {
+    text-align: left;
+}
+
+.content_right {
+    text-align: right;
+    font-family: "Onest", serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 210%;
+    color: #fff;
+}
+
+footer a {
+    text-decoration: none;
+    font-family: "Onest", serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 210%;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+}
+
+
+#catalog {
+    width: 260px;
+    height: 78px;
+    border-radius: 17px;
+    border: none;
+    box-shadow: 0 22px 44px 0 #fb6063;
+    background: linear-gradient(90deg, #b61c19 0%, #fd6266 50%, #b61c19 100%);
+    margin-bottom: 30px;
+}
+
+#catalog:hover {
+    box-shadow: 0 22px 44px 0 #fb6063;
+    background: linear-gradient(90deg, #ca4744 0%, #fd6266 50%, #ca4744 100%);
+}
+
+#catalog:active {
+    box-shadow: 0 22px 44px 0 #fb6063;
+    background: linear-gradient(90deg, #b61c19 0%, #b61c19 50%, #b61c19 100%);
+}
+
+#catalog p {
+    text-decoration: none;
+    font-family: "Montserrat", serif;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.17em;
+    color: white;
+    font-weight: 600;
+}
+
+.heading-center {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 110%;
+    color: #716763;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 34px;
+}
+
+.service_item {
+    border-radius: 20px;
+    width: 280px;
+    height: 320px;
+    box-shadow: 0 0 54px 0 rgba(113, 103, 99, 0.2);
+    background: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.heading_card {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 110%;
+    color: #716763;
+}
+
+.service_item img {
+    width: 497px;
+    height: 370px;
+}
+
+.restoration {
+    background-image: url(../assets/жигули.png);
+    background-size: cover;
+    background-position: center center;
+}
+
+.description_card {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 130%;
+    color: #716763;
+}
+
+.repair {
+    background-image: url(../assets/instrument.png);
+    background-size: 220px;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.rent {
+    background-image: url(../assets/чайка.png);
+    background-size: 410px;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.services a {
+    text-decoration: none;
+}
+
+.service_item:hover {
+    transform: scale(1.05);
+    transition: 1.3s;
+}
+
+.service_item {
+    transform: scale(1);
+    transition: 1.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    transition: 1.3s;
+}
+
+button {
+    transform: scale(1);
+    transition: 1.3s;
+}
+
+.block_form {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.block_form_heading {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 110%;
+    color: #716763;
+}
+
+.block_form_text {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    color: #716763;
+    margin-top: 12px;
+}
+
+.form_name {
+    font-family: "Onest", serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 110%;
+    text-align: center;
+    color: #c02624;
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+form {
+    border-radius: 10px;
+    width: 460px;
+    height: 518px;
+    background: #fff;
+    box-shadow: 0 0 54px 0 rgba(113, 103, 99, 0.2);
+}
+
+.form_container {
+    padding: 45px;
+}
+
+.description_form {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    color: #837a77;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+input {
+    background: #fff;
+    border: 1px solid rgba(166, 160, 157, 0.3);
+    border-radius: 10px;
+    width: 370px;
+    height: 86px;
+}
+
+form button p {
+    font-family: "Montserrat", serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+form button {
+    border-radius: 10px;
+    width: 370px;
+    height: 78px;
+    background: linear-gradient(90deg, #b61c19 0%, #fd6266 50%, #b61c19 100%);
+    border: none;
+}
+
+form button:hover {
+    background: linear-gradient(90deg, #ca4744 0%, #fd6266 50%, #ca4744 100%);
+}
+
+form button:active {
+    background: linear-gradient(90deg, #b61c19 0%, #b61c19 50%, #b61c19 100%);
+}
+
+.politic_form {
+    font-family: "Onest", serif;
+    margin: 0;
+    font-weight: 400;
+    font-size: 13px;
+    text-align: center;
+    color: rgba(113, 103, 99, 0.4);
+    margin-top: 26px;
+}
+
+input::placeholder {
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(131, 122, 119, 0.3);
+    padding-left: 60px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box img {
+    position: absolute;
+    left: 26px;
+    top: 35px;
+}
+
+.content_block_left {
+    display: flex;
+    align-items: center;
+}
+
+.list-nav {
+    list-style: none;
+}
+
+.list-nav_item a {
+    text-decoration: none;
+    font-family: "Onest", serif;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #837a77;
+}
+
+.list-nav_item {
+    margin: 20px;
+}
+
+.navigation_header {
+    box-shadow: 0 0 54px 0 rgba(113, 103, 99, 0.2);
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px 20px 20px 20px;
+    position: absolute;
+    z-index: 1;
+    width: 57vw;
+}
+
+#menu:hover {
+    transform: scale(1.1);
+    transition: 1.3s;
+}
+
+#menu {
+    transition: 1.3s;
+}
+
+.invisible {
+    opacity: 0;
+    transition: 1s;
+}
+
+.visible {
+    opacity: 100%;
+    transition: 1s;
+}
+
+@media (max-width: 1200px) {
+    header {
+        padding-top: 20px;
+    }
+
+    header .content_right {
+        font-size: 12px;
+    }
+
+    #logo, #menu{
+        height: 23px;
+    }
+
+    .container {
+        width: 940px;
+        margin: 0 auto;
+    }
+
+    header .content_left img {
+        margin-right: 20px;
+    }
+
+    .heading-center {
+        font-size: 56px;
+    }
+    .service_item {
+        width: 230px;
+        height: 264px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .heading_card {
+        font-size: 30px;
+    }
+    .description_card {
+        font-size: 12px;
+    }
+
+    .block_form_heading {
+        font-size: 56px;
+    }
+    
+    .block_form_text {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    .image {
+        width: 939px;
+    }
+    .text-description {
+        font-size: 20px;
+    }
+}

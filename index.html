@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <title>Гараж истории</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="content content_left">
+                <img src="assets/меню.png" alt="" id="menu">
+                <a href="index.html"><img src="assets/logo.png" id="logo"></a>
+                
+            </div>
+            <p class="content content_right">
+                <img src="assets/phone.png" alt="">
+                +7 839 239 29 02
+            </p>
+            <nav class="navigation_header menu-box invisible" id="menu-box">
+                <ul class="list-nav">
+                    <li class="list-nav_item"><a href="index.html">Главная</a></li>
+                    <li class="list-nav_item"><a href="services.html">Услуги</a></li>
+                    <li class="list-nav_item"><a href="cars.html">Каталог автомобилей</a></li>
+                </ul>
+            </nav>
+            <p id="name_car">
+
+            </p>
+            <div class="car_info">
+                <div class="info">
+                    <p class="number" id="CarYear"></p>
+                    <p class="text">год выпуска</p>
+                </div>
+                <div class="info">
+                    <p class="number" id="CarPower"></p>
+                    <p class="text">Мощность</p>
+                </div>
+                <div class="info">
+                    <p class="number" id="CarSpeed"></p>
+                    <p class="text">Макс. скорость</p>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="block" id="block_volga">
+                <p class="heading block_text">
+                    Реставрация и аренда <br>
+                    ретро автомобилей
+                </p>
+                <p class="text-description block_text" id="about_text">
+                    Проводим работы по ремонту и реставрации <br>
+                    старых автомобилей. При желании вы можете <br>
+                    арендовать автомобиль из нашего гаража.
+                </p>
+                <a href="cars.html">
+                    <button id="catalog">
+                        <p class="block_text button-catalog-text">
+                            Каталог авто
+                        </p>
+                    </button>
+                </a>
+
+                <img src="assets/волга.png" alt="" id="volga">
+            </div>
+            <div class="block">
+                <p class="heading-center block_text">
+                    Наши услуги
+                </p>
+                <div class="services">
+                    <a href="services.html#restoration">
+                        <div class="service_item restoration">
+                            <p class="heading_card block_text">
+                                Реставрация
+                            </p>
+                            <p class="description_card block_text">
+                                Вернём ваш автомобиль <br>
+                                к жизни за короткий срок
+                            </p>
+                        </div>
+                    </a>
+                    <a href="services.html#repair">
+                        <div class="service_item repair">
+                            <p class="heading_card block_text">
+                                Ремонт
+                            </p>
+                            <p class="description_card block_text">
+                                Оказываем услуги в починке <br>
+                                советских автомобилей
+                            </p>
+                        </div>
+                    </a>
+                    <a href="services.html#rent">
+                        <div class="service_item rent">
+                            <p class="heading_card block_text">
+                                Аренда <br>
+                                автомобилей
+                            </p>
+                            <p class="description_card block_text">
+                                Хотите прокатиться на советских <br>
+                                легендах — мы предоставим вам <br>
+                                эту возможность
+                            </p>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+            <div class="block">
+                <p class="heading-center block_text">
+                    Отзывы о нас
+                </p>
+                <div class="reviews">
+                    <div class="review_item_big review-box">
+                        <div class="review_item_middle review-box-1">
+                            <div class="review_item_small">
+                                <p class="review_card_heading block_text">
+                                    Александр
+                                </p>
+                                <p class="review_card_text block_text">
+                                    Всем советую отреставрировать здесь свой автомобиль! Результатом очень доволен,
+                                    ребята молодцы!!!
+                                </p>
+                                <p class="review_card_img block_text">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                </p>
+                            </div>
+                            <div class="review_item_small">
+                                <p class="review_card_heading block_text">
+                                    Мария
+                                </p>
+                                <p class="review_card_text block_text">
+                                    Брала в аренду здесь автомобиль. Все машины очень ухожены и прекрасно работают
+                                </p>
+                                <p class="review_card_img block_text">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                    <img src="assets/star.png" alt="">
+                                </p>
+                            </div>
+                        </div>
+                        <div class="review_item_middle review-2">
+                            <p class="review_card_heading block_text">
+                                Дмитрий
+                            </p>
+                            <p class="review_card_text block_text">
+                                Очень хорошо работают мастера, реставрация моей машина прошла на ура! Не ожидал, что она
+                                может выглядеть так идеально. Единственный минус, конечно, это большая цена, но она
+                                соответствует результату.
+                            </p>
+                            <p class="review_card_img block_text">
+                                <img src="assets/star.png" alt="">
+                                <img src="assets/star.png" alt="">
+                                <img src="assets/star.png" alt="">
+                                <img src="assets/star.png" alt="">
+                                <img src="assets/star.png" alt="">
+                            </p>
+                        </div>
+                    </div>
+                    <div class="review_item_big review-1">
+                        <p class="review_card_heading block_text">
+                            Евгений
+                        </p>
+                        <p class="review_card_text block_text">
+                            Я давно увлекаюсь ретро автомобилями. Друзья посоветовали сюда обратиться за помощью в
+                            ремонте моей старенькой Волги.
+
+                            Результат превзошёл все мои ожидания!!! Машина стала работать лучше, чем до поломки!
+
+                            Хочу отметить, что здесь работают настоящие профессионалы, на все вопросы мне ответили и
+                            дали много полезных советов по уходу за автомобилем!
+                        </p>
+                        <p class="review_card_img block_text">
+                            <img src="assets/star.png" alt="">
+                            <img src="assets/star.png" alt="">
+                            <img src="assets/star.png" alt="">
+                            <img src="assets/star.png" alt="">
+                            <img src="assets/star.png" alt="">
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="block block_form">
+                <div class="content_block_left">
+                    <div class="block_item_form">
+                        <p class="block_text block_form_heading">
+                            Хотите узнать <br>
+                            подробнее про <br>
+                            наши услуги?
+                        </p>
+                        <p class="block_text block_form_text">
+                            Оставьте заявку на бесплатную <br>
+                            консультацию со специалистом
+                        </p>
+                    </div>
+                </div>
+                <div class="content_form_right">
+                    <div class="block_item_form block_item_form_right">
+                        <form>
+                            <div class="form_container">
+                                <p class="form_name">
+                                    Заполните короткую форму
+                                </p>
+                                <p class="description_form block_text">
+                                    и получите бесплатную консультацию <br>
+                                    от нашего специалиста
+                                </p>
+                                <div class="input-box">
+                                    <input type="text" placeholder="Ваше имя" id="input1">
+                                    <img src="assets/name.png" alt="" id="imgInp1">
+                                </div>
+                                <div class="input-box">
+                                    <input type="number" placeholder="Ваш номер телефона" id="input2">
+                                    <img src="assets/phonenumber.png" alt="" id="imgInp2">
+                                </div>
+                                <button id="btn">
+                                    <p class="block_text">
+                                        Оставить заявку
+                                    </p>
+                                </button>
+                                <p class="politic_form block_text">
+                                    Нажимая кнопку, вы соглашаетесь с условиями политики конфиденциальности
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <div>
+                <p class="content content_left">
+                    <a href="index.html">Главная</a>
+                </p>
+                <p class="content content_right">
+                    +7 839 239 29 02
+                </p>
+            </div>
+            <div>
+                <p class="content content_left">
+                    <a href="services.html">Услуги</a>
+                </p>
+                <p class="content content_right">
+                    info@garage.ru
+                </p>
+            </div>
+            <div>
+                <p class="content content_left">
+                    <a href="cars.html">Автомобили</a>
+                </p>
+                <p class="content content_right">
+                    <img src="assets/vk.png" alt="">
+                    <img src="assets/telegram.png" alt="">
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
